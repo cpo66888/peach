@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>桃園成本與生長紀錄</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="桃園紀錄">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f7a48b">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fffaf7;--card:#fff;--ink:#24170f;--mute:#574339;--line:#efdcd1;--peach:#f7a48b;--peachSoft:#fde3d8;--leaf:#2f6b3a;--leafSoft:#e1f0df;--accent:#c8381a;--cost:#d9621a;--costSoft:#ffe6d1;--grow:#efe7fb;font-size:18px}
+:root.xl{font-size:21px}
+:root,:root[data-theme]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(5.5rem + env(safe-area-inset-bottom))}
+h1,h2,h3{line-height:1.15;margin:0}h2{font-size:1.2rem;font-weight:900}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:52px;border-radius:14px;border:2px solid var(--line);background:var(--card);padding:0 16px;font-weight:700}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+input,select,textarea{font-size:max(16px,1rem);min-height:52px;border:2px solid var(--line);border-radius:12px;background:var(--bg);padding:8px 12px;width:100%}
+.wrap{max-width:1000px;margin:0 auto;padding:0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.mute{color:var(--mute);font-size:.85rem}
+.hide{display:none!important}
+.num{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#lineWarn{background:#ffd60a;color:#000;font-weight:900;font-size:1rem;padding:14px 16px;line-height:1.45}
+header{background:var(--peach);color:#2a1408;padding:14px 0 18px}
+.hrow{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header h1{font-size:clamp(1.4rem,6vw,2rem);font-weight:900}
+.hctl{display:flex;gap:8px}
+header select,header .fs{width:auto;background:rgba(255,255,255,.6);border-color:transparent;font-weight:700;min-height:46px}
+
+.pl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.pl div{background:rgba(255,255,255,.55);border-radius:14px;padding:10px 12px}
+
+.pl span{font-size:.85rem;font-weight:700;display:block}
+.pl b{font-size:clamp(1.2rem,5.5vw,2rem);font-weight:900;line-height:1.1;display:block}
+.pl .in{background:var(--leaf)!important;color:#fff}.pl .out{background:var(--cost)!important;color:#fff}.pl .net{background:var(--card)!important;color:var(--ink)}
+.pl .net b{color:var(--leaf)}.pl .net.loss b{color:var(--accent)}
+#status{font-size:.8rem;margin-top:8px}
+#outbox{margin-top:10px;background:#ffd60a;color:#000;border-radius:14px;padding:10px 12px;display:flex;gap:10px;align-items:center;justify-content:space-between;font-weight:900}
+#outbox button{min-height:46px;background:#000;color:#fff;border:0;flex:none}
+</style>
+<div id="lineWarn" class="hide" role="alert">⚠️ 您目前在 LINE 裡面開啟，請按右下角「⋯」選擇「用 Safari 開啟」，拍照和下載備份才不會卡住！</div>
+<header>
+ <div class="wrap">
+  <div class="hrow"><h1>紅玉桃園紀錄簿</h1><div class="hctl"><button class="fs" id="fsBtn" aria-label="切換字體大小">字更大</button><select id="season" aria-label="選擇產季"></select></div></div>
+  <div class="pl num">
+   <div class="in"><span>賣桃收入</span><b id="hIn">0</b></div>
+   <div class="out"><span>種植支出</span><b id="hOut">0</b></div>
+   <div class="net" id="hNetBox"><span>實際淨賺</span><b id="hNet">0</b></div>
+  </div>
+  <div id="status">連線中…</div>
+  <div id="outbox" class="hide" role="status"><span id="obText"></span><button type="button" id="obGo">立即上傳</button></div>
+ </div>
+</header>
+
+<style>
+main{padding-top:16px}
+section.view{display:grid;gap:14px}
+.zone{border-radius:20px;padding:14px;display:grid;gap:10px}
+.zone h2{font-size:1.15rem}
+.zCost{background:var(--costSoft);border:2px solid #f5c39c}.zCost .tile{background:#fff;color:#8a3a0a;border:2px solid #f0b383}
+.zSale{background:var(--leafSoft);border:2px solid #b5d9b3}.zSale .tile{background:#fff;color:var(--leaf);border:2px solid #9fcb9d}
+.zSale .tile:first-child{background:var(--leaf);color:#fff;border-color:var(--leaf)}
+.banner{width:100%;min-height:84px;border-radius:20px;background:var(--grow);border:2px solid #d6c8f2;color:#3d2a6b;font-size:1.15rem;font-weight:900;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;padding:12px 16px}
+.banner small,.shareBox small{font-size:.8rem;font-weight:500}
+.shareBox{border-radius:20px;background:#06c755;color:#fff;padding:14px;display:grid;gap:10px}
+.shareBox button{background:#fff;color:#05622b;border:0;min-height:72px;text-align:left;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;font-size:1.05rem}
+.shareBox button small{color:#2e5a3c}
+.phi{background:#fff3c4;border:3px solid #e0a800}
+.phi h2{color:#7a4b00}
+.phi li{margin:6px 0}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{min-height:96px;border-radius:18px;font-size:1.15rem;font-weight:900;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;text-align:left;padding:12px 16px;border:0}
+.tile small{font-size:.8rem;font-weight:500;opacity:.85}
+.cmp{display:grid;gap:8px;margin-top:12px}
+.cmpRow{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:10px;align-items:center;font-weight:700}
+.cmpRow i{display:block;height:26px;border-radius:8px;position:relative}
+.cmpRow i em{position:absolute;left:8px;top:50%;transform:translateY(-50%);font-style:normal;font-size:.85rem;color:#fff;white-space:nowrap}
+.bars{display:grid;gap:10px;margin-top:12px}
+.bar{display:grid;grid-template-columns:5em minmax(0,1fr) 6em;gap:10px;align-items:center;font-size:.92rem}
+.bar i{display:block;height:16px;border-radius:8px;background:var(--peach)}
+.bar span:last-child{text-align:right;font-weight:700}
+.months{display:flex;align-items:flex-end;gap:4px;height:170px;margin-top:14px}
+.months>div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:.72rem;color:var(--mute)}
+.months .pair{display:flex;gap:2px;align-items:flex-end;width:100%;justify-content:center;flex:1}
+.months i{width:45%;max-width:16px;border-radius:4px 4px 0 0;min-height:2px}
+.legend{display:flex;gap:14px;font-size:.85rem;margin-top:6px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:4px}
+.cIn{background:var(--leaf)}.cOut{background:var(--peach)}
+.cycle{display:flex;gap:8px;overflow-x:auto;padding:6px 2px 10px}
+.stage{flex:none;min-width:96px;border-radius:14px;padding:10px;background:var(--peachSoft);text-align:center}
+.stage b{display:block}.stage span{font-size:.75rem;color:var(--mute)}
+.stage.now{background:var(--leaf);color:var(--bg)}.stage.now span{color:inherit}
+.stage em{display:block;font-style:normal;font-size:.75rem;margin-top:2px}
+.two{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.strip{display:flex;gap:8px;overflow-x:auto;margin-top:10px}
+.strip img{flex:none;width:120px;height:120px;object-fit:cover;border-radius:12px;cursor:pointer;background:var(--peachSoft)}
+.shead{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+</style>
+<main class="wrap">
+
+<section class="view" id="v-home">
+ <div class="card phi hide" id="phiCard" role="alert"></div>
+ <div class="zone zCost">
+  <h2>💸 花錢・種植成本</h2>
+  <div class="tiles">
+   <button class="tile" data-new="cost">買資材・請工錢<small>肥料、套袋、禮盒、請人剪枝或採收工資</small></button>
+   <button class="tile" data-new="spray">噴藥・施肥紀錄<small>記今天噴幾缸、用哪些藥（自動算每缸成本）</small></button>
+  </div>
+ </div>
+ <div class="zone zSale">
+  <h2>💰 賺錢・賣桃收入</h2>
+  <div class="tiles">
+   <button class="tile" data-new="sale">記賣桃子<small>記幾粒裝、幾盒、單價（自動扣佣金與運費）</small></button>
+   <button class="tile" data-go="sale">賣桃成績單<small>看平均一盒賣多少、各規格均價與行口統計</small></button>
+  </div>
+ </div>
+ <button class="banner" data-new="growth">📷 巡園拍照・記生長<small>拍花況、疏果、套袋與果實大小（純拍照，不算錢）</small></button>
+ <div class="shareBox">
+  <h2>💬 用 LINE 分享紀錄</h2>
+  <button data-share="friends">🍑 傳果況與禮盒價目給親友<small>不會顯示成本和淨賺，適合傳到親友群組</small></button>
+  <button data-share="family">📊 傳完整收支對帳單給家人<small>收入、支出、扣款、淨賺、最近噴藥</small></button>
+ </div>
+ <div class="card">
+  <h2 id="verdict">這一季收支</h2>
+  <div class="cmp" id="cmp"></div>
+ </div>
+ <div class="card">
+  <div class="shead"><h2>生長週期</h2><span class="mute" id="nowStage"></span></div>
+  <div class="cycle" id="cycle"></div>
+ </div>
+ <div class="two">
+  <div class="card"><h2>錢花在哪裡</h2><div class="bars" id="catBars"></div></div>
+  <div class="card"><h2>每月收支</h2><div class="legend"><span><i class="cIn"></i>收入</span><span><i class="cOut"></i>支出</span></div><div class="months num" id="months"></div></div>
+ </div>
+ <div class="card">
+  <div class="shead"><h2>最近照片</h2><button data-go="grow">看全部</button></div>
+  <div class="strip" id="photoStrip"></div>
+ </div>
+ <div class="card">
+  <div class="shead"><h2>最近紀錄</h2><button data-go="list">看全部</button></div>
+  <div id="recent"></div>
+ </div>
+</section>
+
+<style>
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.chips button{flex:none;border-radius:26px;min-height:46px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.rec{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;padding:12px 0;border-top:1px solid var(--line);text-align:left;width:100%;background:none;border-left:0;border-right:0;border-bottom:0;border-radius:0;font-weight:400}
+.rec:first-child{border-top:0}
+.rec .d{font-weight:700;line-height:1.2;text-align:center;min-width:3.2em}
+.rec .d small{display:block;font-weight:400;color:var(--mute);font-size:.75rem}
+.rec .t{font-weight:700}
+.rec .m{font-size:.85rem;color:var(--mute);overflow-wrap:anywhere}
+.rec .a{font-weight:900;text-align:right;color:var(--accent)}
+.rec .a.in{color:var(--leaf)}
+.rec .a small{display:block;font-size:.75rem;font-weight:700;color:var(--mute);margin-top:4px;white-space:nowrap}
+.tag{display:inline-block;font-size:.75rem;padding:1px 8px;border-radius:10px;background:var(--peachSoft);margin-right:6px;font-weight:700;vertical-align:1px}
+.tag.s{background:var(--leafSoft);color:var(--leaf)}.tag.g{background:#efe7fb}.tag.sale{background:var(--leaf);color:var(--bg)}
+.thumbs{grid-column:2/4;display:flex;gap:6px;flex-wrap:wrap}
+.thumbs img{width:60px;height:60px;object-fit:cover;border-radius:8px}
+.empty{padding:22px 0;text-align:center;color:var(--mute)}
+</style>
+<section class="view hide" id="v-list">
+ <div class="card">
+  <h2>帳本</h2>
+  <div class="chips" id="kindChips" style="margin-top:12px"></div>
+  <input id="q" type="search" placeholder="搜尋：藥名、買家、備註…" style="margin-top:10px" aria-label="搜尋紀錄">
+  <div id="list" style="margin-top:6px"></div>
+ </div>
+</section>
+
+<style>
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-top:12px}
+.kp div{background:var(--leafSoft);border-radius:14px;padding:12px}
+.kp span{display:block;font-size:.8rem;font-weight:700;color:var(--mute)}
+.kp b{font-size:1.5rem;font-weight:900;line-height:1.15}
+.kp .warn{background:var(--peachSoft)}
+.gt{width:100%;border-collapse:collapse;margin-top:10px}
+.gt th,.gt td{padding:10px 6px;border-bottom:1px solid var(--line);text-align:right}
+.gt th:first-child,.gt td:first-child{text-align:left}
+.gt th{font-size:.8rem;color:var(--mute)}
+.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;margin-top:12px}
+.spec{border-radius:16px;padding:14px;background:var(--peachSoft);display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:center}
+.spec .dots{grid-row:1/4;display:grid;gap:4px}
+.spec .dots i{display:block;border-radius:50%;background:var(--accent)}
+.spec b{font-size:1.1rem}
+.spec span{font-size:.85rem}
+</style>
+<section class="view hide" id="v-sale">
+ <div class="card">
+  <div class="shead"><h2>賣桃子成績</h2><button class="primary" data-new="sale">＋ 記賣桃子</button></div>
+  <div class="kp num" id="saleKp"></div>
+  <p class="mute" id="saleNote" style="margin:10px 0 0"></p>
+ </div>
+ <div class="two">
+  <div class="card"><h2>各規格賣得如何</h2><table class="gt num" id="gradeTbl"></table></div>
+  <div class="card"><h2>賣給誰</h2><div class="bars" id="chanBars"></div></div>
+ </div>
+ <div class="shareBox">
+  <h2>💬 用 LINE 分享紀錄</h2>
+  <button data-share="friends">🍑 傳果況與禮盒價目給親友<small>不會顯示成本和淨賺，適合傳到親友群組</small></button>
+  <button data-share="family">📊 傳完整收支對帳單給家人<small>收入、支出、扣款、淨賺、最近噴藥</small></button>
+ </div>
+ <div class="card">
+  <h2>紅玉禮盒規格</h2>
+  <p class="mute" style="margin:6px 0 0">精緻禮盒淨重約 1.8～2.3 台斤（約 1,050～1,400 公克）</p>
+  <div class="specs" id="specs"></div>
+ </div>
+ <div class="card"><h2>賣出紀錄</h2><div id="saleList"></div></div>
+</section>
+
+<style>
+.prod{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:12px 0;border-top:1px solid var(--line);width:100%;text-align:left;background:none;border-left:0;border-right:0;border-bottom:0;border-radius:0;font-weight:400}
+.prod .pc{text-align:right;font-weight:900}
+.prod .pc small{display:block;font-weight:400;font-size:.75rem;color:var(--mute)}
+.grp{margin-top:14px;font-size:.9rem;font-weight:900;color:var(--accent)}
+.calc{display:grid;gap:10px;grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
+.calcOut{grid-column:1/-1;font-size:1.05rem;background:var(--peachSoft);border-radius:12px;padding:12px}
+</style>
+<section class="view hide" id="v-prod">
+ <div class="card">
+  <h2>這次要泡多少藥？</h2>
+  <p class="mute" style="margin:6px 0 10px">選藥、填缸數，馬上算出用量和成本。</p>
+  <div class="calc">
+   <select id="cProd" aria-label="藥劑"></select>
+   <input id="cTanks" type="number" inputmode="decimal" min="0" step="0.5" value="4" aria-label="缸數">
+   <div class="calcOut" id="cOut">—</div>
+  </div>
+ </div>
+ <div class="card">
+  <div class="shead"><h2>藥劑・肥料庫</h2><button id="addProd">＋ 新增</button></div>
+  <input id="pq" type="search" placeholder="搜尋藥劑…" style="margin-top:10px" aria-label="搜尋藥劑">
+  <div id="prods"></div>
+ </div>
+</section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;margin-top:12px}
+.gal figure{margin:0;cursor:pointer}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;display:block;background:var(--peachSoft)}
+.gal figcaption{font-size:.75rem;color:var(--mute);margin-top:4px}
+</style>
+<section class="view hide" id="v-grow">
+ <div class="card">
+  <div class="shead"><h2>各階段紀錄</h2><button data-new="growth">＋ 拍照記生長</button></div>
+  <div class="chips" id="stageChips" style="margin-top:12px"></div>
+  <div id="growList" style="margin-top:6px"></div>
+ </div>
+ <div class="card"><h2>照片牆</h2><div class="gal" id="gallery"></div></div>
+</section>
+
+<style>
+.bk{display:grid;gap:10px;margin-top:12px}
+.bk button{min-height:64px;padding:10px 16px;font-size:1.05rem;text-align:left;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.bk button small{font-weight:400;font-size:.8rem;color:var(--mute)}
+#impBox{margin-top:12px;background:var(--peachSoft);border-radius:14px;padding:14px}
+</style>
+<section class="view hide" id="v-more">
+ <div class="card" id="cloudCard">
+  <h2>☁️ 雲端連線設定</h2>
+  <p class="mute" style="margin:6px 0 10px">貼上 Google Apps Script 的網頁應用程式網址（結尾是 /exec）和家庭通行碼。每支手機只要設定一次。</p>
+  <label class="f"><span>Apps Script 網址</span><input id="gUrl" type="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://script.google.com/macros/s/…/exec"></label>
+  <label class="f"><span>家庭通行碼</span><input id="gKey" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="和 Code.gs 裡的 FAMILY_KEY 一樣"></label>
+  <button id="gSave" class="primary" style="width:100%">儲存並測試連線</button>
+  <p id="gMsg" class="mute" style="margin:10px 0 0"></p>
+ </div>
+ <div class="card">
+  <h2>匯出備份</h2>
+  <p class="mute" style="margin:6px 0 0">資料平常就存在 Google 試算表裡；建議每個月再下載一份備份。</p>
+  <div id="expHelp" class="hide" style="margin-top:12px;background:#fff3c4;border-radius:14px;padding:12px;line-height:1.7"></div>
+  <div class="bk">
+   <button id="expX">下載 Excel 檔<small>全部產季的紀錄、噴藥明細、銷售明細、藥劑庫、每季總表</small></button>
+   <button id="expLine" style="background:#06c755;color:#fff;border-color:#06c755">📤 透過 LINE 傳送備份檔保存<small style="color:#eafff0">把 Excel 備份傳到自己的 LINE 記事本（Keep）或家人群組</small></button>
+   <button id="expJ">下載完整備份檔（.json）<small>包含照片連結，用來完整還原</small></button>
+  </div>
+ </div>
+ <div class="card">
+  <h2>匯入資料</h2>
+  <p class="mute" style="margin:6px 0 0">可匯入這裡下載的 Excel 或備份檔，也可以匯入舊版（Claude 版）下載的備份檔。編號相同的會更新，沒有編號的會新增，不會刪掉原本的紀錄。要新增紀錄，可以先下載 Excel，在「紀錄」表最下面加一列，編號留空。</p>
+  <label class="bk"><span style="display:flex;align-items:center;justify-content:center;min-height:64px;border:2px dashed var(--mute);border-radius:14px;font-weight:700;cursor:pointer">選擇 Excel 或備份檔</span><input type="file" id="impFile" accept=".xlsx,.json,application/json,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" style="display:none"></label>
+  <div id="impBox" class="hide"></div>
+ </div>
+ <div class="card">
+  <h2>預設值</h2>
+  <div class="g2" style="margin-top:12px">
+   <label class="f"><span>市場／中盤商佣金（%）</span><input id="sComm" type="number" inputmode="decimal" min="0" step="0.5"></label>
+   <label class="f"><span>每次噴藥缸數</span><input id="sTanks" type="number" inputmode="decimal" min="0" step="0.5"></label>
+  </div>
+  <button id="saveSet" class="primary">儲存預設值</button>
+ </div>
+</section>
+</main>
+
+<style>
+nav.tabs{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom);z-index:5}
+nav.tabs button{flex:1;max-width:150px;border:0;border-radius:0;background:none;min-height:68px;font-size:.85rem;color:var(--mute);padding:0 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;line-height:1.1}
+nav.tabs button b{font-size:1.6rem;line-height:1}
+nav.tabs button[aria-current=page]{color:var(--accent);font-weight:900;box-shadow:inset 0 4px 0 var(--accent)}
+</style>
+<nav class="tabs" aria-label="分頁">
+ <button data-v="home" aria-current="page"><b>🏠</b>首頁</button>
+ <button data-v="list"><b>📒</b>帳本</button>
+ <button data-v="sale"><b>🍑</b>賣桃</button>
+ <button data-v="prod"><b>🧪</b>藥劑</button>
+ <button data-v="grow"><b>🌱</b>生長</button>
+ <button data-v="more"><b>💾</b>備份</button>
+</nav>
+
+<style>
+.sheet{position:fixed;inset:0;background:rgba(20,10,5,.55);z-index:20;display:flex;align-items:flex-end;justify-content:center}
+.panel{background:var(--bg);width:100%;max-width:640px;max-height:95vh;overflow:auto;border-radius:22px 22px 0 0;padding:16px 16px calc(20px + env(safe-area-inset-bottom))}
+@media(min-width:700px){.sheet{align-items:center}.panel{border-radius:22px}}
+.ptop{display:flex;justify-content:space-between;align-items:center;gap:8px;position:sticky;top:-16px;background:var(--bg);padding:6px 0 10px;z-index:2}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:12px}
+.seg button{padding:0 6px;font-size:.95rem}
+.seg [data-k=cost],.seg [data-k=spray]{border-color:#f0b383;color:#8a3a0a}
+.seg [data-k=sale]{border-color:#9fcb9d;color:var(--leaf)}
+.seg [data-k=growth]{border-color:#d6c8f2;color:#3d2a6b}
+.seg [data-k=cost][aria-pressed=true],.seg [data-k=spray][aria-pressed=true]{background:var(--cost);color:#fff;border-color:var(--cost)}
+.seg [data-k=sale][aria-pressed=true]{background:var(--leaf);color:#fff;border-color:var(--leaf)}
+.seg [data-k=growth][aria-pressed=true]{background:#5b3fa0;color:#fff;border-color:#5b3fa0}
+.f{display:grid;gap:4px;margin-bottom:12px}.f>span{font-size:.9rem;color:var(--mute);font-weight:700}
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.quick{display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 12px}
+.quick button{min-height:42px;border-radius:22px;font-size:.85rem;padding:0 12px}
+.amtQ{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:-4px 0 14px}.amtQ button{padding:0 2px;font-size:.95rem;min-height:56px}
+.recipe{display:grid;gap:6px;margin-bottom:12px}.recipe button{text-align:left;min-height:56px;font-weight:500;font-size:.9rem;padding:8px 12px;background:var(--costSoft);border-color:#f0b383}.recipe b{color:#8a3a0a}
+.item{border:2px solid var(--line);border-radius:14px;padding:10px;margin-bottom:8px;display:grid;gap:8px;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 5.5em}
+.item .nm{grid-column:1/-1;display:flex;gap:8px}
+.item .nm input{flex:1}
+.item .nm button,.line .del{flex:none;width:52px;padding:0}
+.est{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:var(--peachSoft);border-radius:14px;padding:12px;margin-bottom:12px}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.pick button{padding:0 4px;font-size:.9rem;line-height:1.15}
+.pick button small{display:block;font-weight:400;font-size:.7rem}
+.pick button[aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.line{border:2px solid var(--line);border-radius:14px;padding:10px;margin-bottom:10px;display:grid;gap:8px}
+.lrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:end}
+.step{display:grid;grid-template-columns:52px minmax(0,1fr) 52px;gap:4px}
+.step input{text-align:center;font-weight:900}
+.step button{padding:0;font-size:1.4rem}
+.lsum{display:flex;justify-content:space-between;align-items:center;font-weight:700}
+.tot{background:var(--leafSoft);border-radius:14px;padding:12px;margin-bottom:12px;display:grid;gap:4px}
+.tot div{display:flex;justify-content:space-between}
+.tot .n{font-size:1.4rem;font-weight:900;color:var(--leaf);border-top:1px solid var(--line);padding-top:6px}
+.phs{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.ph{position:relative}.ph img{width:88px;height:88px;object-fit:cover;border-radius:10px;display:block}
+.ph button{position:absolute;top:-8px;right:-8px;width:32px;height:32px;min-height:0;padding:0;border-radius:50%;background:var(--ink);color:var(--bg);border:0}
+.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.danger{color:var(--accent)}
+.acts{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;margin-top:6px;position:sticky;bottom:-20px;background:var(--bg);padding:10px 0}
+.acts .primary{flex:1;max-width:300px;min-height:58px;font-size:1.1rem}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+#lb img{max-width:100%;max-height:80vh;border-radius:8px}
+#lb p{color:#fff;margin:10px 0 0;text-align:center}
+#toast{position:fixed;left:50%;transform:translateX(-50%);top:calc(14px + env(safe-area-inset-top));box-shadow:0 6px 20px rgba(0,0,0,.3);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:14px;z-index:40;max-width:90vw;font-weight:700}
+</style>
+
+<div class="sheet hide" id="recSheet" role="dialog" aria-modal="true" aria-labelledby="recTitle">
+ <form class="panel" id="recForm">
+  <div class="ptop"><h2 id="recTitle">新增紀錄</h2><button type="button" data-close>關閉</button></div>
+  <div class="seg" id="kindSeg">
+   <button type="button" data-k="cost">💸 買東西/工資</button>
+   <button type="button" data-k="spray">🧪 噴藥施肥</button>
+   <button type="button" data-k="sale">💰 賣桃賺錢</button>
+   <button type="button" data-k="growth">📷 拍照生長</button>
+  </div>
+  <div class="g2">
+   <label class="f"><span>日期</span><input type="date" id="fDate" required></label>
+   <label class="f"><span>生長階段</span><select id="fStage"></select></label>
+  </div>
+
+  <div id="costBox">
+   <label class="f"><span>花在什麼</span><input id="fTitle" placeholder="例如：基肥、剪枝工資"></label>
+   <div class="quick" id="quick"></div>
+   <div class="g2">
+    <label class="f"><span>分類</span><select id="fCat"></select></label>
+    <label class="f" id="amtBox"><span>金額（元）</span><input id="fAmt" type="number" inputmode="numeric" min="0" step="1"></label>
+   </div>
+   <div class="amtQ" id="amtQ"><button type="button" data-add="500">+500</button><button type="button" data-add="1000">+1000</button><button type="button" data-add="2000">+2000</button><button type="button" data-add="5000">+5000</button><button type="button" data-add="0" class="danger">清除</button></div>
+  </div>
+
+  <div id="sprayBox">
+   <div class="f" id="recipeWrap"><span>📋 帶入上次噴藥配方（點一下就填好，只要改日期和缸數）</span><div class="recipe" id="recipe"></div></div>
+   <label class="f"><span>這次泡幾缸</span><input id="fTanks" type="number" inputmode="decimal" min="0" step="0.5"></label>
+   <div id="items"></div>
+   <button type="button" id="addItem" style="width:100%;margin-bottom:12px">＋ 再加一種藥／肥料</button>
+   <div class="est"><span>照藥劑庫估算：<b id="estSum">0</b> 元</span><button type="button" id="useEst">填入金額</button></div>
+   <label class="f"><span>這次花了多少錢（元）</span><input id="fAmt2" type="number" inputmode="numeric" min="0" step="1"><small class="mute">用以前買的藥可以留空，避免重複算</small></label>
+  </div>
+
+  <div id="saleBox">
+   <div class="phi hide" id="phiSale" style="border-radius:14px;padding:12px;margin-bottom:12px"></div>
+   <div class="f"><span>賣給誰</span><div class="pick" id="chanPick"></div></div>
+   <label class="f"><span>買家名字／行口（可不填）</span><input id="fBuyer" list="buyers" placeholder="例如：西螺果菜市場、阿明"></label>
+   <div id="lines"></div>
+   <button type="button" id="addLine" style="width:100%;margin-bottom:12px">＋ 再加一種規格</button>
+   <div class="g2">
+    <label class="f"><span>佣金（%）</span><input id="fComm" type="number" inputmode="decimal" min="0" step="0.5"></label>
+    <label class="f"><span>運費（元）</span><input id="fFreight" type="number" inputmode="numeric" min="0"></label>
+   </div>
+   <label class="f"><span>其他扣款（搬運、理貨、管理費）</span><input id="fOther" type="number" inputmode="numeric" min="0"></label>
+   <div class="tot num"><div><span>賣得總額</span><b id="tGross">0</b></div><div><span>扣掉佣金</span><b id="tComm">0</b></div><div><span>扣掉運費與其他</span><b id="tFee">0</b></div><div class="n"><span>實際拿到</span><span id="tNet">0</span></div></div>
+  </div>
+
+  <div id="growTitle"><label class="f"><span>標題</span><input id="fGTitle" placeholder="例如：滿開、果實像彈珠大"></label></div>
+  <label class="f"><span>備註／觀察</span><textarea id="fNote" rows="3" placeholder="可以用手機鍵盤的麥克風說話輸入"></textarea></label>
+  <div class="f"><span>照片</span>
+   <label id="phBtn" class="hide" style="display:flex;align-items:center;justify-content:center;min-height:68px;border:3px dashed var(--cost);background:var(--costSoft);border-radius:16px;cursor:pointer;font-weight:900;font-size:1.05rem;color:#8a3a0a;text-align:center;padding:8px">📷 拍照／從 iPhone 相簿選照片<input type="file" id="fPhoto" accept="image/*" multiple style="display:none"></label>
+   <span class="mute hide" id="phNo"></span>
+   <div class="phs" id="phs"></div>
+  </div>
+  <div class="acts">
+   <button type="button" class="danger" id="delRec">刪除</button>
+   <button type="submit" class="primary">儲存</button>
+  </div>
+ </form>
+</div>
+
+<div class="sheet hide" id="prodSheet" role="dialog" aria-modal="true" aria-labelledby="prodTitle">
+ <form class="panel" id="prodForm">
+  <div class="ptop"><h2 id="prodTitle">藥劑</h2><button type="button" data-close>關閉</button></div>
+  <label class="f"><span>名稱</span><input id="pName" required></label>
+  <div class="g2">
+   <label class="f"><span>類別</span><select id="pType"></select></label>
+   <label class="f"><span>一瓶／一包多少錢</span><input id="pPrice" type="number" inputmode="numeric" min="0"></label>
+  </div>
+  <div class="g2">
+   <label class="f"><span>一瓶裝多少</span><input id="pPkg" type="number" inputmode="decimal" min="0" step="any"></label>
+   <label class="f"><span>單位</span><select id="pPkgU"></select></label>
+  </div>
+  <div class="g2">
+   <label class="f"><span>每缸用多少</span><input id="pDose" type="number" inputmode="decimal" min="0" step="any"></label>
+   <label class="f"><span>單位</span><select id="pDoseU"></select></label>
+  </div>
+  <div class="g2">
+   <label class="f"><span>安全採收期（天）</span><input id="pPhi" type="number" inputmode="numeric" min="0" step="1" placeholder="看農藥瓶上標示"></label>
+   <label class="f"><span>用途／備註</span><input id="pNote" placeholder="例如：防薊馬"></label>
+  </div>
+  <div class="est"><span>每缸成本約 <b id="pPer">—</b> 元</span></div>
+  <div class="acts"><button type="button" class="danger" id="delProd">刪除</button><button type="submit" class="primary">儲存</button></div>
+ </form>
+</div>
+
+<div class="sheet hide" id="shareSheet" role="dialog" aria-modal="true" aria-labelledby="shTitle">
+ <div class="panel">
+  <div class="ptop"><h2 id="shTitle">已複製！請打開 LINE 貼上</h2><button type="button" data-close>關閉</button></div>
+  <p class="mute" style="margin:0 0 8px" id="shHint">在 LINE 的聊天框長按，選「貼上」就好。</p>
+  <textarea id="shText" rows="12" readonly style="font-size:1rem;line-height:1.6"></textarea>
+  <div style="display:grid;gap:10px;margin-top:12px">
+   <a id="shLine" href="#" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;min-height:60px;border-radius:14px;background:#06c755;color:#fff;font-weight:900;text-decoration:none;font-size:1.1rem">打開 LINE 直接傳送</a>
+   <button type="button" id="shCopy">📋 再複製一次</button>
+  </div>
+ </div>
+</div>
+<div id="lb" class="hide"><img alt=""><p></p><button style="margin-top:12px" id="lbClose">關閉</button></div>
+<div id="toast" class="hide" role="status"></div>
+<datalist id="prodNames"></datalist><datalist id="buyers"></datalist>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=v=>{const n=parseFloat(v);return isFinite(n)?n:0};
+const money=n=>Math.round(n).toLocaleString('zh-TW');
+const CATS=['農藥','肥料','工資','伙食','套袋','包裝材料','運費','工具油料','其他'];
+const STAGES=[['採後管理','6–9月'],['基肥','10月'],['剪枝','11月'],['清園休眠','11–12月'],['開花','12–1月'],['著果','1月'],['疏果','2月'],['套袋','2–3月'],['果實肥大','3–4月'],['採收','4–5月']];
+const TYPES=['殺菌','殺蟲','殺草','營養生長','展著劑','肥料','清園','其他'];
+const UNITS={cc:['v',1],ml:['v',1],L:['v',1000],g:['w',1],kg:['w',1000],'兩':['w',37.5],'包':['包',1],'罐':['罐',1],'瓶':['瓶',1],'桶':['桶',1]};
+const KIND={cost:'花費',spray:'噴藥施肥',sale:'賣桃子',growth:'生長'};
+const GRADES=[
+ {g:'6粒',d:'頂級大果',w:'單果約 4.5～5 兩以上',u:'盒',n:6,use:'高級送禮'},
+ {g:'8粒',d:'特大果 4A～5A',w:'單果約 3.5～4.5 兩',u:'盒',n:8,use:'市場最主流的送禮規格'},
+ {g:'10粒',d:'大果／中大果',w:'單果約 3～3.8 兩',u:'盒',n:10,use:'體面又有顆數'},
+ {g:'12粒',d:'中果',w:'單果約 2.5～3 兩',u:'盒',n:12,use:'一般伴手禮、大盒裝'},
+ {g:'散裝',d:'論斤賣',w:'',u:'斤',n:0},
+ {g:'格外品',d:'次級、小果、傷果',w:'',u:'斤',n:0}];
+const CHANS=['果菜市場','中盤商','農會','自己賣／宅配','親友','其他'];
+const FEECHANS=['果菜市場','中盤商','農會'];
+const QUICK=[['基肥','肥料'],['澆肥','肥料'],['下肥工資','工資'],['剪枝工資','工資'],['套袋工資','工資'],['採收工資','工資'],['分級包裝工資','工資'],['請工砍草','工資'],['便當點心','伙食'],['紙袋（套袋）','套袋'],['禮盒','包裝材料'],['紙箱','包裝材料'],['網套／泡棉','包裝材料'],['貼紙／膠帶','包裝材料'],['宅配運費','運費'],['載去市場油錢','運費'],['加油','工具油料'],['割草機零件','工具油料']];
+/* ====== 雲端設定：可以直接把網址寫在這裡，或在「備份」分頁貼上 ====== */
+const GAS_URL='';      // 例如 'https://script.google.com/macros/s/xxxx/exec'
+const FAMILY_KEY='';   // 和 Code.gs 的 FAMILY_KEY 一樣
+let local=false;
+let recs=[],prods=[],settings={comm:6,tanks:4};
+let SETV=null;
+
+const todayStr=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const ymd=s=>{const [y,m,d]=(s||'').split('-').map(Number);return {y,m,d}};
+const seasonOf=s=>{const {y,m}=ymd(s);return (m>=6?y+1:y)-1911};
+const roc=s=>{const {y,m,d}=ymd(s);return {y:y-1911,md:m+'/'+d}};
+const pendURL={};
+const blob=id=>String(id).startsWith('pending:')?(pendURL[id]||''):'/_blob/'+encodeURIComponent(id);
+const isSale=r=>r.kind==='sale';
+const costOf=r=>isSale(r)?0:num(r.amount);
+const incOf=r=>isSale(r)?num(r.net):0;
+
+function perTank(p,dose,unit){
+ if(!p||!p.price||!p.pkg)return null;
+ const a=UNITS[p.pkgU],b=UNITS[unit||p.doseU];
+ const d=dose??p.dose; if(!a||!b||a[0]!==b[0]||!d)return null;
+ return p.price/(p.pkg*a[1])*(num(d)*b[1]);
+}
+const findProd=n=>prods.find(p=>p.name===(n||'').trim());
+function saleCalc(r){
+ const gross=(r.lines||[]).reduce((t,l)=>t+num(l.qty)*num(l.price),0);
+ const comm=Math.round(gross*num(r.commPct)/100);
+ const fee=num(r.freight)+num(r.otherFee);
+ return {gross,comm,fee,net:gross-comm-fee};
+}
+
+/* ---------- season ---------- */
+let curSeason=seasonOf(todayStr()),view='home',kindF='all',stageF='all';
+function seasons(){const s=new Set([seasonOf(todayStr())]);recs.forEach(r=>r.date&&s.add(seasonOf(r.date)));return [...s].sort((a,b)=>b-a)}
+const inSeason=()=>recs.filter(r=>r.date&&seasonOf(r.date)===curSeason);
+function renderSeason(){const sel=$('season'),list=seasons();if(!list.includes(curSeason))curSeason=list[0];sel.innerHTML=list.map(s=>`<option value="${s}">${s} 年產季</option>`).join('');sel.value=curSeason}
+
+/* ---------- render ---------- */
+function render(){
+ renderSeason();
+ const rs=inSeason().sort((a,b)=>b.date.localeCompare(a.date));
+ const out=rs.reduce((t,r)=>t+costOf(r),0),inc=rs.reduce((t,r)=>t+incOf(r),0),net=inc-out;
+ $('hIn').textContent=money(inc);$('hOut').textContent=money(out);$('hNet').textContent=(net<0?'−':'')+money(Math.abs(net));
+ $('hNetBox').classList.toggle('loss',net<0);
+ const mx=Math.max(1,inc,out);
+ $('verdict').textContent=inc===0?`這一季目前花了 ${money(out)} 元，還沒有賣出紀錄`:net>=0?`這一季淨賺 ${money(net)} 元`:`這一季目前還差 ${money(-net)} 元回本`;
+ $('cmp').innerHTML=`<div class="cmpRow"><span>收入</span><i class="cIn" style="width:${Math.max(2,inc/mx*100).toFixed(1)}%"><em>${money(inc)}</em></i></div><div class="cmpRow"><span>支出</span><i class="cOut" style="width:${Math.max(2,out/mx*100).toFixed(1)}%"><em>${money(out)}</em></i></div>`;
+ const withStage=rs.filter(r=>r.stage);
+ const now=withStage[0]?.stage||STAGES[stageByMonth()][0];
+ $('nowStage').textContent='目前：'+now;
+ $('cycle').innerHTML=STAGES.map(([n,m])=>{const c=rs.filter(r=>r.stage===n).length;return `<div class="stage${n===now?' now':''}"><b>${n}</b><span>${m}</span><em>${c?c+' 筆':'—'}</em></div>`}).join('');
+ const byCat=CATS.map(c=>[c,rs.filter(r=>!isSale(r)&&(r.cat||'其他')===c).reduce((t,r)=>t+costOf(r),0)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);
+ const cm=Math.max(1,...byCat.map(x=>x[1]));
+ $('catBars').innerHTML=byCat.length?byCat.map(([c,v])=>`<div class="bar num"><span>${c}</span><i style="width:${(v/cm*100).toFixed(1)}%"></i><span>${money(v)}</span></div>`).join(''):'<div class="empty">還沒有花費紀錄</div>';
+ const ms=[6,7,8,9,10,11,12,1,2,3,4,5];
+ const mo=ms.map(m=>rs.filter(r=>ymd(r.date).m===m).reduce((t,r)=>t+costOf(r),0));
+ const mi=ms.map(m=>rs.filter(r=>ymd(r.date).m===m).reduce((t,r)=>t+incOf(r),0));
+ const mm=Math.max(1,...mo,...mi);
+ $('months').innerHTML=ms.map((m,i)=>`<div title="${m}月 收入${money(mi[i])} 支出${money(mo[i])}"><div class="pair"><i class="cIn" style="height:${(mi[i]/mm*100).toFixed(1)}%"></i><i class="cOut" style="height:${(mo[i]/mm*100).toFixed(1)}%"></i></div>${m}月</div>`).join('');
+ const phs=rs.flatMap(r=>(r.photos||[]).map(p=>({id:p,r})));
+ $('photoStrip').innerHTML=phs.length?phs.slice(0,20).map(p=>`<img loading="lazy" src="${blob(p.id)}" data-ph="${esc(p.id)}" data-cap="${esc(capOf(p.r))}" alt="">`).join(''):'<div class="empty" style="width:100%">按上面「拍照記生長」開始記錄</div>';
+ $('recent').innerHTML=rs.length?rs.slice(0,5).map(recRow).join(''):'<div class="empty">還沒有紀錄</div>';
+ const ph=phiActive();$('phiCard').classList.toggle('hide',!ph.length);if(ph.length)$('phiCard').innerHTML=phiHtml(ph);
+ renderList();renderSale();renderProds();renderGrow();renderCalc();
+ $('prodNames').innerHTML=prods.map(p=>`<option value="${esc(p.name)}">`).join('');
+ $('buyers').innerHTML=[...new Set(recs.filter(isSale).map(r=>r.buyer).filter(Boolean))].map(b=>`<option value="${esc(b)}">`).join('');
+}
+const MSTAGE={6:0,7:0,8:0,9:0,10:1,11:2,12:4,1:5,2:6,3:8,4:9,5:9};
+function stageByMonth(){return MSTAGE[new Date().getMonth()+1]}
+const stageForDate=d=>STAGES[MSTAGE[ymd(d).m]??0][0];
+const addDays=(d,n)=>{const {y,m,d:dd}=ymd(d);const t=new Date(y,m-1,dd+n);return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')};
+const dayDiff=(a,b)=>{const A=ymd(a),B=ymd(b);return Math.round((new Date(B.y,B.m-1,B.d)-new Date(A.y,A.m-1,A.d))/864e5)};
+function phiActive(){const t=todayStr(),out=[];recs.filter(r=>r.kind==='spray'&&r.date&&r.date<=t).forEach(r=>(r.items||[]).forEach(i=>{const p=findProd(i.name);const n=num(p?.phi);if(n>0){const safe=addDays(r.date,n);if(safe>t)out.push({name:i.name,date:r.date,safe,left:dayDiff(t,safe)})}}));return out.sort((a,b)=>b.left-a.left)}
+function phiHtml(list){const r=s=>{const d=roc(s);return d.y+'/'+d.md};return `<h2>⚠️ 還在安全採收期內，先不要採收</h2><ul style="margin:8px 0 0;padding-left:1.2em">${list.map(x=>`<li><b>${esc(x.name)}</b>：${r(x.date)} 噴的，要到 <b>${r(x.safe)}</b> 之後才能採（還有 ${x.left} 天）</li>`).join('')}</ul>`}
+function capOf(r){const d=roc(r.date);return `${d.y}/${d.md} ${r.stage||''} ${r.title||''}`.trim()}
+function itemsText(r){return (r.items||[]).map(i=>`${i.name}${i.dose?' '+i.dose+(i.unit||''):''}`).join('、')}
+function linesText(r){return (r.lines||[]).map(l=>`${l.grade} ${l.qty}${l.unit||'盒'}×${l.price}`).join('、')}
+function recRow(r){
+ const d=roc(r.date);
+ const tag=isSale(r)?'<span class="tag sale">賣出</span>':r.kind==='spray'?'<span class="tag s">噴藥施肥</span>':r.kind==='growth'?'<span class="tag g">生長</span>':`<span class="tag">${esc(r.cat||'其他')}</span>`;
+ const meta=isSale(r)?[r.channel,r.buyer,linesText(r),r.note].filter(Boolean).map(esc).join('・'):[r.stage,r.kind==='spray'&&r.tanks?r.tanks+' 缸':'',itemsText(r),r.note].filter(Boolean).map(esc).join('・');
+ const th=(r.photos||[]).length?`<div class="thumbs">${r.photos.slice(0,4).map(p=>`<img loading="lazy" src="${blob(p)}" alt="">`).join('')}</div>`:'';
+ const amt=isSale(r)?`<span class="a in num">+${money(r.net)}<small>修改 ›</small></span>`:`<span class="a num">${costOf(r)?'−'+money(costOf(r)):''}<small>修改 ›</small></span>`;
+ return `<button class="rec" data-id="${esc(r.id)}"><span class="d num">${d.md}<small>${d.y}</small></span><span><span class="t">${tag}${esc(r.title||KIND[r.kind])}</span><br><span class="m">${meta}</span></span>${amt}${th}</button>`;
+}
+function renderList(){
+ $('kindChips').innerHTML=[['all','全部'],['cost','花費'],['spray','噴藥施肥'],['sale','賣出'],['growth','生長']].map(([k,n])=>`<button data-kf="${k}" aria-pressed="${kindF===k}">${n}</button>`).join('');
+ const q=$('q').value.trim().toLowerCase();
+ const rs=inSeason().filter(r=>kindF==='all'||r.kind===kindF).filter(r=>!q||JSON.stringify([r.title,r.note,r.cat,r.stage,r.items,r.buyer,r.channel,r.lines]).toLowerCase().includes(q)).sort((a,b)=>b.date.localeCompare(a.date));
+ const o=rs.reduce((t,r)=>t+costOf(r),0),i=rs.reduce((t,r)=>t+incOf(r),0);
+ $('list').innerHTML=rs.length?`<p class="mute" style="margin:8px 0 0">${rs.length} 筆${o?`，支出 ${money(o)} 元`:''}${i?`，收入 ${money(i)} 元`:''}</p>`+rs.map(recRow).join(''):'<div class="empty">沒有符合的紀錄</div>';
+}
+function renderSale(){
+ const rs=inSeason(),sales=rs.filter(isSale).sort((a,b)=>b.date.localeCompare(a.date));
+ const out=rs.reduce((t,r)=>t+costOf(r),0),inc=sales.reduce((t,r)=>t+num(r.net),0),gross=sales.reduce((t,r)=>t+num(r.gross),0);
+ const lines=sales.flatMap(r=>(r.lines||[]).map(l=>({...l,ch:r.channel})));
+ const boxes=lines.filter(l=>(l.unit||'盒')==='盒').reduce((t,l)=>t+num(l.qty),0);
+ const jin=lines.filter(l=>l.unit==='斤').reduce((t,l)=>t+num(l.qty),0);
+ const boxRev=lines.filter(l=>(l.unit||'盒')==='盒').reduce((t,l)=>t+num(l.qty)*num(l.price),0);
+ const avg=boxes?boxRev/boxes:0,costBox=boxes?out/boxes:0;
+ $('saleKp').innerHTML=`<div><span>實際拿到</span><b>${money(inc)}</b></div><div><span>賣出盒數</span><b>${money(boxes)}</b>${jin?`<span>另 ${money(jin)} 斤散裝</span>`:''}</div><div><span>平均一盒賣</span><b>${boxes?money(avg):'—'}</b></div><div class="warn"><span>平均一盒成本</span><b>${boxes?money(costBox):'—'}</b></div>`;
+ $('saleNote').textContent=boxes?`一盒成本是用這一季全部支出 ${money(out)} 元 ÷ 賣出 ${money(boxes)} 盒算的。佣金、運費共扣了 ${money(gross-inc)} 元。`:'記了賣出紀錄後，這裡會算出每盒平均賣價和成本。';
+ const gs=GRADES.map(G=>{const ls=lines.filter(l=>l.grade===G.g);const q=ls.reduce((t,l)=>t+num(l.qty),0);const v=ls.reduce((t,l)=>t+num(l.qty)*num(l.price),0);return {G,q,v}}).filter(x=>x.q);
+ $('gradeTbl').innerHTML=gs.length?`<tr><th>規格</th><th>數量</th><th>平均單價</th><th>金額</th></tr>`+gs.map(x=>`<tr><td><b>${x.G.g}</b></td><td>${money(x.q)} ${x.G.u}</td><td>${money(x.v/x.q)}</td><td>${money(x.v)}</td></tr>`).join(''):'<tr><td class="empty">還沒有賣出紀錄</td></tr>';
+ const ch=CHANS.map(c=>[c,sales.filter(r=>r.channel===c).reduce((t,r)=>t+num(r.net),0)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);
+ const cm=Math.max(1,...ch.map(x=>x[1]));
+ $('chanBars').innerHTML=ch.length?ch.map(([c,v])=>`<div class="bar num"><span>${esc(c)}</span><i style="width:${(v/cm*100).toFixed(1)}%;background:var(--leaf)"></i><span>${money(v)}</span></div>`).join(''):'<div class="empty">還沒有賣出紀錄</div>';
+ $('saleList').innerHTML=sales.length?sales.map(recRow).join(''):'<div class="empty">還沒有賣出紀錄</div>';
+}
+$('specs').innerHTML=GRADES.filter(G=>G.n).map(G=>{const c=G.n/2,sz=[0,0,0,26,22,18,16][c]||14;return `<div class="spec"><div class="dots" style="grid-template-columns:repeat(${c},${sz}px)">${('<i style="width:'+sz+'px;height:'+sz+'px"></i>').repeat(G.n)}</div><b>${G.g}裝・${G.d}</b><span>${G.w}</span><span class="mute">${G.use}</span></div>`}).join('');
+function renderProds(){
+ const q=$('pq').value.trim();
+ const ps=prods.filter(p=>!q||(p.name+(p.note||'')+(p.type||'')).includes(q));
+ $('prods').innerHTML=ps.length?TYPES.map(t=>{const g=ps.filter(p=>(p.type||'其他')===t).sort((a,b)=>a.name.localeCompare(b.name,'zh-Hant'));if(!g.length)return '';return `<div class="grp">${t}</div>`+g.map(p=>{const pt=perTank(p);return `<button class="prod" data-pid="${esc(p.id)}"><span><b>${esc(p.name)}</b><br><span class="mute">${[p.price?'$'+money(p.price):'',p.pkg?p.pkg+(p.pkgU||''):'',p.dose?'每缸 '+p.dose+(p.doseU||''):'',num(p.phi)?'安全期 '+p.phi+' 天':'',p.note].filter(Boolean).map(esc).join('・')}</span></span><span class="pc num">${pt!=null?money(pt):'—'}<small>元／缸</small></span></button>`}).join('')}).join(''):'<div class="empty">還沒有藥劑</div>';
+}
+function renderCalc(){const sel=$('cProd'),v=sel.value;sel.innerHTML='<option value="">選擇藥劑…</option>'+[...prods].sort((a,b)=>a.name.localeCompare(b.name,'zh-Hant')).map(p=>`<option value="${esc(p.id)}">${esc(p.name)}</option>`).join('');sel.value=v;calc()}
+function calc(){
+ const p=prods.find(x=>x.id===$('cProd').value),t=num($('cTanks').value);
+ if(!p){$('cOut').textContent='—';return}
+ const pt=perTank(p);
+ let s=p.dose?`共要 <b>${+(num(p.dose)*t).toFixed(2)} ${esc(p.doseU||'')}</b>（每缸 ${esc(p.dose)}${esc(p.doseU||'')}）`:'這個藥還沒填每缸用量';
+ if(pt!=null){const a=UNITS[p.pkgU],b=UNITS[p.doseU];s+=`<br>成本約 <b>${money(pt*t)} 元</b>，用掉約 ${(num(p.dose)*b[1]*t/(p.pkg*a[1])).toFixed(2)} 瓶／包`}
+ $('cOut').innerHTML=s;
+}
+function renderGrow(){
+ $('stageChips').innerHTML=[['all','全部']].concat(STAGES.map(s=>[s[0],s[0]])).map(([k,n])=>`<button data-sf="${esc(k)}" aria-pressed="${stageF===k}">${esc(n)}</button>`).join('');
+ const rs=inSeason().filter(r=>!isSale(r)&&(r.kind!=='cost'||(r.photos||[]).length)).filter(r=>stageF==='all'||r.stage===stageF).sort((a,b)=>b.date.localeCompare(a.date));
+ $('growList').innerHTML=rs.length?rs.map(recRow).join(''):'<div class="empty">這個階段還沒有紀錄</div>';
+ const phs=inSeason().filter(r=>stageF==='all'||r.stage===stageF).sort((a,b)=>b.date.localeCompare(a.date)).flatMap(r=>(r.photos||[]).map(p=>({id:p,r})));
+ $('gallery').innerHTML=phs.length?phs.map(p=>`<figure><img loading="lazy" src="${blob(p.id)}" data-ph="${esc(p.id)}" data-cap="${esc(capOf(p.r))}" alt=""><figcaption>${esc(capOf(p.r))}</figcaption></figure>`).join(''):'<div class="empty" style="grid-column:1/-1">還沒有照片</div>';
+}
+
+/* ---------- nav ---------- */
+function go(v){view=v;document.querySelectorAll('.view').forEach(s=>s.classList.toggle('hide',s.id!=='v-'+v));document.querySelectorAll('nav.tabs button').forEach(b=>b.dataset.v===v?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));scrollTo(0,0);try{history.replaceState(null,'','#'+v)}catch(e){}}
+document.querySelector('nav.tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(b.dataset.v)});
+$('season').onchange=e=>{curSeason=+e.target.value;render()};
+$('q').oninput=renderList;$('pq').oninput=renderProds;$('cProd').onchange=calc;$('cTanks').oninput=calc;
+try{if(localStorage.getItem('peachXL')==='1')document.documentElement.classList.add('xl')}catch(e){}
+const fsLabel=()=>$('fsBtn').textContent=document.documentElement.classList.contains('xl')?'字小一點':'字更大';fsLabel();
+$('fsBtn').onclick=()=>{const on=document.documentElement.classList.toggle('xl');try{localStorage.setItem('peachXL',on?'1':'0')}catch(e){}fsLabel()};
+document.addEventListener('click',e=>{
+ const nw=e.target.closest('[data-new]');if(nw){openRec(null,nw.dataset.new);return}
+ const g=e.target.closest('[data-go]');if(g){go(g.dataset.go);return}
+ const sh=e.target.closest('[data-share]');if(sh){shareText(sh.dataset.share);return}
+ const kf=e.target.closest('[data-kf]');if(kf){kindF=kf.dataset.kf;renderList();return}
+ const sf=e.target.closest('[data-sf]');if(sf){stageF=sf.dataset.sf;renderGrow();return}
+ const ph=e.target.closest('img[data-ph]');if(ph){openLb(ph.dataset.ph,ph.dataset.cap);return}
+ const rc=e.target.closest('.rec');if(rc){openRec(recs.find(r=>r.id===rc.dataset.id));return}
+ const pd=e.target.closest('.prod');if(pd){openProd(prods.find(p=>p.id===pd.dataset.pid));return}
+ if(e.target.matches('[data-close]'))closeSheets();
+});
+function openLb(id,cap){const lb=$('lb');lb.querySelector('img').src=blob(id);lb.querySelector('p').textContent=cap||'';lb.classList.remove('hide')}
+$('lbClose').onclick=()=>$('lb').classList.add('hide');
+$('lb').onclick=e=>{if(e.target.id==='lb')$('lb').classList.add('hide')};
+function closeSheets(){$('recSheet').classList.add('hide');$('prodSheet').classList.add('hide');$('shareSheet').classList.add('hide');editing=null;editingP=null}
+addEventListener('keydown',e=>{if(e.key==='Escape'){closeSheets();$('lb').classList.add('hide')}});
+let tt;function toast(s,ms=2800){const t=$('toast');t.textContent=s;t.classList.remove('hide');clearTimeout(tt);tt=setTimeout(()=>t.classList.add('hide'),ms)}
+
+/* ---------- record editor ---------- */
+let editing=null,kind='cost',photos=[],delArm=false,channel='果菜市場';
+$('fStage').innerHTML='<option value="">（不指定）</option>'+STAGES.map(s=>`<option>${s[0]}</option>`).join('');
+$('fCat').innerHTML=CATS.map(c=>`<option>${c}</option>`).join('');
+$('quick').innerHTML=QUICK.map(([t,c])=>`<button type="button" data-qt="${esc(t)}" data-qc="${esc(c)}">${esc(t)}</button>`).join('');
+$('amtQ').onclick=e=>{const b=e.target.closest('[data-add]');if(!b)return;const n=+b.dataset.add;$('fAmt').value=n?num($('fAmt').value)+n:''};
+$('quick').onclick=e=>{const b=e.target.closest('[data-qt]');if(!b)return;$('fTitle').value=b.dataset.qt;$('fCat').value=b.dataset.qc;$('fAmt').focus()};
+const unitOpts=Object.keys(UNITS).map(u=>`<option>${u}</option>`).join('');
+function setKind(k){
+ kind=k;document.querySelectorAll('#kindSeg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
+ $('costBox').classList.toggle('hide',k==='growth'||k==='sale');$('amtBox').classList.toggle('hide',k!=='cost');$('quick').classList.toggle('hide',k!=='cost');$('amtQ').classList.toggle('hide',k!=='cost');
+ $('fTitle').previousElementSibling.textContent=k==='spray'?'標題（可不填）':'花在什麼';
+ $('sprayBox').classList.toggle('hide',k!=='spray');$('saleBox').classList.toggle('hide',k!=='sale');$('growTitle').classList.toggle('hide',k!=='growth');
+ if(k==='sale'&&!$('lines').children.length)addLine();
+ if(k==='sale'&&!stageTouched)$('fStage').value='採收';else if(!stageTouched&&!editing)$('fStage').value=stageForDate($('fDate').value||todayStr());
+ if(k==='spray')drawRecipes();
+ if(k==='sale'){const ph=phiActive();$('phiSale').classList.toggle('hide',!ph.length);if(ph.length)$('phiSale').innerHTML=phiHtml(ph)}
+}
+$('kindSeg').onclick=e=>{const b=e.target.closest('button');if(b)setKind(b.dataset.k)};
+let stageTouched=false;
+$('fStage').onchange=()=>stageTouched=true;
+$('fDate').onchange=()=>{if(!stageTouched&&$('fDate').value)$('fStage').value=kind==='sale'?'採收':stageForDate($('fDate').value)};
+// spray items
+function itemHtml(i={}){return `<div class="item"><div class="nm"><input list="prodNames" class="iName" placeholder="藥劑名稱" value="${esc(i.name)}" aria-label="藥劑名稱"><button type="button" class="iDel" aria-label="移除這一項">✕</button></div><input class="iDose" type="number" inputmode="decimal" step="any" min="0" placeholder="每缸用量" value="${esc(i.dose)}" aria-label="每缸用量"><select class="iUnit" aria-label="單位">${unitOpts}</select><input class="iCost" type="number" inputmode="numeric" min="0" placeholder="元" value="${esc(i.cost)}" aria-label="成本"><input class="iPur" placeholder="用途（如：防薊馬）" value="${esc(i.purpose)}" style="grid-column:1/-1" aria-label="用途"></div>`}
+function addItem(i){const w=document.createElement('div');w.innerHTML=itemHtml(i);const el=w.firstChild;el.querySelector('.iUnit').value=i?.unit||'cc';$('items').append(el);return el}
+$('addItem').onclick=()=>addItem().querySelector('.iName').focus();
+$('items').addEventListener('click',e=>{if(e.target.closest('.iDel')){e.target.closest('.item').remove();est()}});
+$('items').addEventListener('input',e=>{
+ const it=e.target.closest('.item');if(!it)return;
+ if(e.target.classList.contains('iName')){const p=findProd(e.target.value);if(p){if(!it.querySelector('.iDose').value&&p.dose)it.querySelector('.iDose').value=p.dose;if(p.doseU)it.querySelector('.iUnit').value=p.doseU;if(!it.querySelector('.iPur').value&&p.note)it.querySelector('.iPur').value=p.note;it.querySelector('.iCost').dataset.auto='1'}}
+ if(e.target.classList.contains('iCost'))e.target.dataset.auto='';
+ est();
+});
+$('fTanks').oninput=est;
+function est(){
+ const t=num($('fTanks').value);let s=0;
+ $('items').querySelectorAll('.item').forEach(it=>{const c=it.querySelector('.iCost');const p=findProd(it.querySelector('.iName').value);if(c.dataset.auto==='1'||(!c.value&&p)){const pt=perTank(p,it.querySelector('.iDose').value,it.querySelector('.iUnit').value);if(pt!=null){c.value=Math.round(pt*t);c.dataset.auto='1'}}s+=num(c.value)});
+ $('estSum').textContent=money(s);return s;
+}
+function drawRecipes(){
+ const seen=new Set(),list=[];
+ [...recs].filter(r=>r.kind==='spray'&&(r.items||[]).length&&r.id!==editing?.id).sort((a,b)=>b.date.localeCompare(a.date)).forEach(r=>{const k=r.items.map(i=>i.name).join('|');if(!seen.has(k)&&list.length<3){seen.add(k);list.push(r)}});
+ $('recipeWrap').classList.toggle('hide',!list.length);
+ $('recipe').innerHTML=list.map(r=>{const d=roc(r.date);return `<button type="button" data-rc="${esc(r.id)}"><b>${d.y}/${d.md}${r.tanks?'・'+r.tanks+' 缸':''}</b><br>${esc(itemsText(r))}</button>`}).join('');
+}
+$('recipe').onclick=e=>{const b=e.target.closest('[data-rc]');if(!b)return;const r=recs.find(x=>x.id===b.dataset.rc);if(!r)return;
+ $('items').innerHTML='';r.items.forEach(i=>{const el=addItem({...i,cost:''});el.querySelector('.iCost').dataset.auto='1'});
+ if(r.tanks)$('fTanks').value=r.tanks;if(!$('fTitle').value)$('fTitle').value='';est();toast('配方帶好了，請確認缸數和日期');};
+$('useEst').onclick=()=>{$('fAmt2').value=Math.round(est())};
+// sale lines
+$('chanPick').innerHTML=CHANS.map(c=>`<button type="button" data-ch="${esc(c)}">${esc(c)}</button>`).join('');
+function setChan(c,auto){channel=c;document.querySelectorAll('#chanPick button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.ch===c));if(auto)$('fComm').value=FEECHANS.includes(c)?settings.comm:0;saleSum()}
+$('chanPick').onclick=e=>{const b=e.target.closest('[data-ch]');if(b)setChan(b.dataset.ch,true)};
+function lineHtml(){return `<div class="line"><div class="pick">${GRADES.map(G=>`<button type="button" data-gr="${esc(G.g)}">${esc(G.g)}<small>${esc(G.n?G.d:G.d)}</small></button>`).join('')}</div><div class="lrow"><div class="f" style="margin:0"><span class="lq">數量（盒）</span><div class="step"><button type="button" class="sMi" aria-label="減少">−</button><input class="lQty" type="number" inputmode="numeric" min="0" step="1" aria-label="數量"><button type="button" class="sPl" aria-label="增加">＋</button></div></div><label class="f" style="margin:0"><span class="lp">一盒賣多少</span><input class="lPrice" type="number" inputmode="numeric" min="0" step="1"></label></div><div class="lsum"><span class="lSub num">小計 0 元</span><button type="button" class="del danger" aria-label="移除這個規格">✕</button></div></div>`}
+function addLine(l){
+ const w=document.createElement('div');w.innerHTML=lineHtml();const el=w.firstChild;$('lines').append(el);
+ setGrade(el,l?.grade||'8粒');if(l){el.querySelector('.lQty').value=l.qty??'';el.querySelector('.lPrice').value=l.price??''}
+ saleSum();return el;
+}
+function setGrade(el,g){const G=GRADES.find(x=>x.g===g)||GRADES[1];el.dataset.g=G.g;el.dataset.u=G.u;el.querySelectorAll('[data-gr]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.gr===G.g));el.querySelector('.lq').textContent=`數量（${G.u}）`;el.querySelector('.lp').textContent=`一${G.u}賣多少`;saleSum()}
+$('addLine').onclick=()=>addLine();
+$('lines').addEventListener('click',e=>{
+ const el=e.target.closest('.line');if(!el)return;
+ const g=e.target.closest('[data-gr]');if(g){setGrade(el,g.dataset.gr);return}
+ const q=el.querySelector('.lQty');
+ if(e.target.closest('.sMi')){q.value=Math.max(0,num(q.value)-1);saleSum()}
+ if(e.target.closest('.sPl')){q.value=num(q.value)+1;saleSum()}
+ if(e.target.closest('.del')){el.remove();saleSum()}
+});
+$('lines').addEventListener('input',saleSum);
+['fComm','fFreight','fOther'].forEach(i=>$(i).addEventListener('input',saleSum));
+function readLines(){return [...$('lines').querySelectorAll('.line')].map(el=>({grade:el.dataset.g,unit:el.dataset.u,qty:num(el.querySelector('.lQty').value),price:num(el.querySelector('.lPrice').value)})).filter(l=>l.qty||l.price)}
+function saleSum(){
+ $('lines').querySelectorAll('.line').forEach(el=>el.querySelector('.lSub').textContent=`小計 ${money(num(el.querySelector('.lQty').value)*num(el.querySelector('.lPrice').value))} 元`);
+ const c=saleCalc({lines:readLines(),commPct:$('fComm').value,freight:$('fFreight').value,otherFee:$('fOther').value});
+ $('tGross').textContent=money(c.gross);$('tComm').textContent='−'+money(c.comm);$('tFee').textContent='−'+money(c.fee);$('tNet').textContent=money(c.net)+' 元';return c;
+}
+function openRec(r,k){
+ editing=r||null;delArm=false;stageTouched=!!r;$('delRec').textContent='刪除';
+ $('recTitle').textContent=r?'修改紀錄':'新增紀錄';
+ $('items').innerHTML='';$('lines').innerHTML='';
+ $('fDate').value=r?.date||todayStr();$('fStage').value=r?.stage||'';
+ $('fTitle').value=r&&r.kind!=='growth'?r.title||'':'';$('fGTitle').value=r?.kind==='growth'?r.title||'':'';
+ $('fCat').value=r?.cat&&CATS.includes(r.cat)?r.cat:'農藥';$('fAmt').value=r?.kind==='cost'?(r.amount??''):'';$('fAmt2').value=r?.kind==='spray'?(r.amount||''):'';
+ $('fTanks').value=r?.tanks??settings.tanks;$('fNote').value=r?.note||'';
+ (r?.items||[]).forEach(addItem);if(!r?.items?.length)addItem();
+ $('fBuyer').value=r?.buyer||'';$('fFreight').value=r?.freight||'';$('fOther').value=r?.otherFee||'';
+ (r?.lines||[]).forEach(addLine);
+ setChan(r?.channel||'果菜市場',!r);if(r&&isSale(r))$('fComm').value=r.commPct??0;
+ setKind(r?.kind||k||'cost');est();saleSum();
+ photos=[...(r?.photos||[])];drawPhotos();
+ $('delRec').classList.toggle('hide',!r);
+ $('phBtn').classList.remove('hide');
+ $('recSheet').classList.remove('hide');
+}
+function drawPhotos(){$('phs').innerHTML=photos.map((p,i)=>`<div class="ph"><img src="${blob(p)}" alt=""><button type="button" data-rm="${i}" aria-label="移除照片">✕</button></div>`).join('')}
+$('phs').onclick=e=>{const b=e.target.closest('[data-rm]');if(b){photos.splice(+b.dataset.rm,1);drawPhotos()}};
+async function shrink(file){try{const bm=await createImageBitmap(file);const k=Math.min(1,1600/Math.max(bm.width,bm.height));const c=document.createElement('canvas');c.width=Math.round(bm.width*k);c.height=Math.round(bm.height*k);c.getContext('2d').drawImage(bm,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(r,'image/jpeg',.82))}catch(e){return file}}
+let uploading=0;
+$('fPhoto').onchange=async e=>{
+ const files=[...e.target.files];e.target.value='';
+ let offPh=0;
+ for(const f of files){uploading++;toast('照片處理中…',60000);let b=null;try{b=await shrink(f);if(!cloudReady())throw {code:'unavailable'};const r=await withTimeout(uploadPhoto(b),45000);photos.push(r.url);drawPhotos()}catch(err){if(b&&isOffline(err)){photos.push(await keepPending(b));offPh++;drawPhotos()}else toast('照片上傳失敗：'+(err?.message||''))}finally{uploading--}}
+ if(!uploading)toast(offPh?'沒有訊號，照片先存在手機裡，有網路會自動上傳。記得按「儲存」':'照片放好了，記得按「儲存」',4000);
+};
+$('recForm').onsubmit=async e=>{
+ e.preventDefault();if(uploading){toast('照片還在上傳，請稍等');return}
+ const d={kind,date:$('fDate').value,stage:$('fStage').value,note:$('fNote').value.trim(),photos,updated:new Date().toISOString()};
+ if(kind==='cost'){d.title=$('fTitle').value.trim();d.cat=$('fCat').value;d.amount=num($('fAmt').value);if(!d.amount){toast('請填金額');$('fAmt').focus();return}}
+ else if(kind==='spray'){const items=[...$('items').querySelectorAll('.item')].map(it=>({name:it.querySelector('.iName').value.trim(),dose:it.querySelector('.iDose').value,unit:it.querySelector('.iUnit').value,cost:it.querySelector('.iCost').value?num(it.querySelector('.iCost').value):'',purpose:it.querySelector('.iPur').value.trim()})).filter(i=>i.name);d.cat=$('fCat').value;d.tanks=num($('fTanks').value);d.items=items;d.amount=num($('fAmt2').value);d.title=$('fTitle').value.trim()||items.slice(0,3).map(i=>i.name).join('、')||'噴藥施肥'}
+ else if(kind==='sale'){d.lines=readLines();if(!d.lines.length){toast('請至少填一種規格的數量和價錢');return}d.channel=channel;d.buyer=$('fBuyer').value.trim();d.commPct=num($('fComm').value);d.freight=num($('fFreight').value);d.otherFee=num($('fOther').value);const c=saleCalc(d);Object.assign(d,{gross:c.gross,comm:c.comm,net:c.net,amount:0,cat:'銷售'});d.title=`賣給${d.buyer||channel}`}
+ else{d.amount=0;d.title=$('fGTitle').value.trim()||d.stage||'生長紀錄'}
+ const ok=await save('records',editing?.id,d);if(ok)closeSheets();
+};
+$('delRec').onclick=async()=>{if(!delArm){delArm=true;$('delRec').textContent='再按一次就刪除';return}await remove('records',editing.id);closeSheets()};
+
+/* ---------- product editor ---------- */
+let editingP=null,pDelArm=false;
+$('pType').innerHTML=TYPES.map(t=>`<option>${t}</option>`).join('');$('pPkgU').innerHTML=unitOpts;$('pDoseU').innerHTML=unitOpts;
+function readP(){return {name:$('pName').value.trim(),type:$('pType').value,price:num($('pPrice').value),pkg:num($('pPkg').value),pkgU:$('pPkgU').value,dose:num($('pDose').value),doseU:$('pDoseU').value,phi:num($('pPhi').value),note:$('pNote').value.trim()}}
+function pPer(){const pt=perTank(readP());$('pPer').textContent=pt!=null?money(pt):'—（要填價格、一瓶裝多少、每缸用多少）'}
+$('prodForm').addEventListener('input',pPer);
+function openProd(p){editingP=p||null;pDelArm=false;$('delProd').textContent='刪除';$('prodTitle').textContent=p?'修改藥劑':'新增藥劑';
+ $('pName').value=p?.name||'';$('pType').value=p?.type||'殺蟲';$('pPrice').value=p?.price||'';$('pPkg').value=p?.pkg||'';$('pPkgU').value=p?.pkgU||'cc';$('pDose').value=p?.dose||'';$('pDoseU').value=p?.doseU||'cc';$('pNote').value=p?.note||'';$('pPhi').value=p?.phi||'';
+ $('delProd').classList.toggle('hide',!p);pPer();$('prodSheet').classList.remove('hide')}
+$('addProd').onclick=()=>openProd(null);
+$('prodForm').onsubmit=async e=>{e.preventDefault();if(await save('products',editingP?.id,{...readP(),updated:new Date().toISOString()}))closeSheets()};
+$('delProd').onclick=async()=>{if(!pDelArm){pDelArm=true;$('delProd').textContent='再按一次就刪除';return}await remove('products',editingP.id);closeSheets()};
+
+/* ---------- settings ---------- */
+function showSet(){$('sComm').value=settings.comm;$('sTanks').value=settings.tanks}
+$('saveSet').onclick=async()=>{settings={comm:num($('sComm').value),tanks:num($('sTanks').value)};await write('settings/main',{...settings},'預設值已儲存')};
+
+/* ---------- export / import ---------- */
+let XLSX=null;
+function loadXLSX(){if(window.XLSX)return Promise.resolve(window.XLSX);return new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js';s.onload=()=>ok(window.XLSX);s.onerror=()=>no(new Error('Excel 工具載入失敗'));document.head.append(s)})}
+const REC_COLS=['編號','產季','日期','類型','分類','階段','項目','缸數','支出金額','通路','買家','賣得總額','佣金%','佣金','運費','其他扣款','實際收入','備註','照片數'];
+function recToRow(r){const c=isSale(r)?saleCalc(r):{};return [r.id,seasonOf(r.date),r.date,KIND[r.kind]||r.kind,isSale(r)?'銷售':r.cat||'',r.stage||'',r.title||'',r.kind==='spray'?num(r.tanks):'',costOf(r)||'',r.channel||'',r.buyer||'',isSale(r)?c.gross:'',isSale(r)?num(r.commPct):'',isSale(r)?c.comm:'',isSale(r)?num(r.freight):'',isSale(r)?num(r.otherFee):'',isSale(r)?c.net:'',r.note||'',(r.photos||[]).length||'']}
+async function buildXlsx(){
+  const X=await loadXLSX();
+  const all=[...recs].sort((a,b)=>a.date.localeCompare(b.date));
+  const wb=X.utils.book_new();
+  const sum=[['產季','賣桃收入','種植支出','淨賺',...CATS]];
+  seasons().slice().reverse().forEach(s=>{const rs=all.filter(r=>seasonOf(r.date)===s);const o=rs.reduce((t,r)=>t+costOf(r),0),i=rs.reduce((t,r)=>t+incOf(r),0);sum.push([s+'年產季',i,o,i-o,...CATS.map(c=>rs.filter(r=>!isSale(r)&&(r.cat||'其他')===c).reduce((t,r)=>t+costOf(r),0))])});
+  const add=(name,rows,w)=>{const ws=X.utils.aoa_to_sheet(rows);ws['!cols']=(w||rows[0].map(()=>12)).map(x=>({wch:x}));X.utils.book_append_sheet(wb,ws,name)};
+  add('每季總表',sum);
+  add('紀錄',[REC_COLS,...all.map(recToRow)],[12,6,11,8,8,9,26,5,9,10,12,9,6,8,7,8,9,36,6]);
+  add('噴藥明細',[['紀錄編號','日期','藥劑','每缸用量','單位','缸數','成本','用途'],...all.filter(r=>r.kind==='spray').flatMap(r=>(r.items||[]).map(i=>[r.id,r.date,i.name,i.dose,i.unit,num(r.tanks),i.cost,i.purpose||'']))],[12,11,14,8,6,6,8,16]);
+  add('銷售明細',[['紀錄編號','日期','通路','買家','規格','數量','單位','單價','小計'],...all.filter(isSale).flatMap(r=>(r.lines||[]).map(l=>[r.id,r.date,r.channel||'',r.buyer||'',l.grade,num(l.qty),l.unit||'盒',num(l.price),num(l.qty)*num(l.price)]))],[12,11,10,14,8,6,5,8,10]);
+  add('藥劑庫',[['編號','名稱','類別','價格','包裝量','包裝單位','每缸用量','用量單位','每缸成本','安全採收期(天)','用途備註'],...prods.map(p=>{const pt=perTank(p);return [p.id,p.name,p.type||'',p.price||'',p.pkg||'',p.pkgU||'',p.dose||'',p.doseU||'',pt!=null?Math.round(pt):'',num(p.phi)||'',p.note||'']})],[10,14,8,7,7,7,8,7,8,10,20]);
+  return new Blob([X.write(wb,{type:'array',bookType:'xlsx'})],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+}
+const xName=()=>`紅玉桃園紀錄 ${todayStr()}.xlsx`;
+async function exportX(){try{toast('正在做 Excel…',60000);await saveFile(xName(),await buildXlsx())}catch(e){toast('匯出失敗：'+(e?.message||e))}}
+$('expLine').onclick=async()=>{
+ const help=$('expHelp');
+ try{
+  toast('正在準備備份檔…',60000);const b=await buildXlsx();
+  const file=new File([b],xName(),{type:b.type});
+  if(navigator.canShare&&navigator.canShare({files:[file]})){
+   try{await navigator.share({files:[file],title:'紅玉桃園備份'});toast('已送出');help.classList.add('hide');return}catch(e){if(e?.name==='AbortError'){toast('已取消');return}}
+  }
+  help.classList.remove('hide');
+  help.innerHTML='<b>這支手機不能直接分享檔案，已改成下載：</b><br>1. 打開 iPhone 的「檔案」App → 「下載項目」<br>2. 長按剛下載的 Excel 檔 → 「分享」<br>3. 點 <b>LINE</b>，選「Keep 記事本」或家人群組，按「傳送」<br>如果是在 LINE 裡面開這個網頁，請先改用 Safari 打開。';
+  await saveFile(xName(),b);
+ }catch(e){toast('備份失敗：'+(e?.message||e))}
+};
+async function saveFile(name,data){
+ try{
+  const b=data instanceof Blob?data:new Blob([data],{type:'application/json'});
+  const u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(u),60000);toast('檔案已下載（iPhone 在「檔案」App 的「下載項目」）',5000);
+ }catch(e){toast('下載失敗')}
+}
+$('expX').onclick=exportX;
+$('expJ').onclick=()=>saveFile(`紅玉桃園備份 ${todayStr()}.json`,JSON.stringify({app:'peach-log',version:3,exported:new Date().toISOString(),records:recs,products:prods,settings},null,1));
+let pending=null;
+$('impFile').onchange=async e=>{
+ const f=e.target.files[0];e.target.value='';if(!f)return;
+ try{
+  let R=[],P=[];
+  if(/\.json$/i.test(f.name)){const j=JSON.parse(await f.text());R=j.records||[];P=j.products||[];if(j.settings)pending={settings:j.settings}}
+  else{toast('讀取 Excel 中…',60000);const X=await loadXLSX();const wb=X.read(await f.arrayBuffer(),{type:'array',cellDates:false});({R,P}=fromWorkbook(X,wb))}
+  pending={...(pending||{}),R:R.filter(r=>r&&r.date),P:P.filter(p=>p&&p.name)};
+  const ids=new Set(recs.map(r=>r.id)),pn=new Set(prods.map(p=>p.id));
+  const nu=pending.R.filter(r=>!r.id||!ids.has(r.id)).length,up=pending.R.length-nu;
+  const pnu=pending.P.filter(p=>!p.id||!pn.has(p.id)).length,pup=pending.P.length-pnu;
+  const box=$('impBox');box.classList.remove('hide');
+  box.innerHTML=`<b>「${esc(f.name)}」讀到：</b><br>紀錄：新增 ${nu} 筆、更新 ${up} 筆<br>藥劑：新增 ${pnu} 種、更新 ${pup} 種<div class="acts" style="position:static"><button type="button" id="impNo">取消</button><button type="button" class="primary" id="impGo">確定匯入</button></div>`;
+  $('impNo').onclick=()=>{pending=null;box.classList.add('hide')};
+  $('impGo').onclick=runImport;toast('檢查一下數量，再按「確定匯入」');
+ }catch(err){toast('看不懂這個檔案：'+(err?.message||''),5000)}
+};
+function dateCell(v,X){if(typeof v==='number'){const d=X.SSF.parse_date_code(v);return d.y+'-'+String(d.m).padStart(2,'0')+'-'+String(d.d).padStart(2,'0')}const s=String(v||'').trim();let m=s.match(/^(\d{2,4})[\/\-.](\d{1,2})[\/\-.](\d{1,2})/);if(!m)return '';let y=+m[1];if(y<1000)y+=1911;return y+'-'+m[2].padStart(2,'0')+'-'+m[3].padStart(2,'0')}
+function fromWorkbook(X,wb){
+ const sheet=n=>wb.Sheets[n]?X.utils.sheet_to_json(wb.Sheets[n],{defval:''}):[];
+ const KR=Object.fromEntries(Object.entries(KIND).map(([k,v])=>[v,k]));KR['賣出']='sale';
+ const items={},lines={};
+ sheet('噴藥明細').forEach(x=>{const id=String(x['紀錄編號']||'');if(!id)return;(items[id]=items[id]||[]).push({name:String(x['藥劑']||''),dose:String(x['每缸用量']??''),unit:String(x['單位']||'cc'),cost:x['成本']===''?'':num(x['成本']),purpose:String(x['用途']||'')})});
+ sheet('銷售明細').forEach(x=>{const id=String(x['紀錄編號']||'');if(!id)return;(lines[id]=lines[id]||[]).push({grade:String(x['規格']||''),unit:String(x['單位']||'盒'),qty:num(x['數量']),price:num(x['單價'])})});
+ const R=sheet('紀錄').map(x=>{
+  const id=String(x['編號']||'').trim(),k=KR[String(x['類型']).trim()]||'cost',old=recs.find(r=>r.id===id);
+  const r={kind:k,date:dateCell(x['日期'],X),stage:String(x['階段']||''),title:String(x['項目']||''),note:String(x['備註']||''),photos:old?.photos||[],updated:new Date().toISOString()};
+  if(id)r.id=id;
+  if(k==='sale'){Object.assign(r,{cat:'銷售',channel:String(x['通路']||''),buyer:String(x['買家']||''),commPct:num(x['佣金%']),freight:num(x['運費']),otherFee:num(x['其他扣款']),lines:lines[id]||old?.lines||[],amount:0});if(!r.lines.length&&num(x['賣得總額']))r.lines=[{grade:'散裝',unit:'斤',qty:1,price:num(x['賣得總額'])}];const c=saleCalc(r);Object.assign(r,{gross:c.gross,comm:c.comm,net:c.net})}
+  else{r.cat=String(x['分類']||'其他');r.amount=num(x['支出金額']);if(k==='spray'){r.tanks=num(x['缸數']);r.items=items[id]||old?.items||[]}}
+  return r;
+ });
+ const P=sheet('藥劑庫').map(x=>{const p={name:String(x['名稱']||'').trim(),type:String(x['類別']||'其他'),price:num(x['價格']),pkg:num(x['包裝量']),pkgU:String(x['包裝單位']||'cc'),dose:num(x['每缸用量']),doseU:String(x['用量單位']||'cc'),phi:num(x['安全採收期(天)']),note:String(x['用途備註']||''),updated:new Date().toISOString()};const id=String(x['編號']||'').trim();if(id)p.id=id;return p});
+ return {R,P};
+}
+async function runImport(){
+ const p=pending;if(!p)return;pending=null;const box=$('impBox');
+ const ops=[];
+ const keep=old=>(old||[]).filter(x=>/^https:\/\//.test(x)||String(x).startsWith('pending:'));
+ p.P.forEach(o=>{const {id,...d}=o;ops.push({path:'products/'+(id||newId()),data:d})});
+ p.R.forEach(o=>{const {id,...d}=o;d.photos=keep(d.photos);ops.push({path:'records/'+(id||newId()),data:d})});
+ if(p.settings)ops.push({path:'settings/main',data:{comm:num(p.settings.comm),tanks:num(p.settings.tanks)}});
+ for(const o of ops){outbox=outbox.filter(x=>x.path!==o.path);outbox.push({...o,ts:Date.now()})}
+ lsSet(OBKEY,outbox);overlay();cacheNow();render();showOutbox();
+ box.textContent=cloudReady()?`已加入 ${ops.length} 筆，正在上傳到 Google 試算表…`:`已存進這支手機 ${ops.length} 筆。設定好雲端網址後會自動上傳。`;
+ await flush(true);
+ if(cloudReady()&&!outbox.length)box.textContent=`匯入完成，共 ${ops.length} 筆，已存到 Google 試算表 ✓`;
+}
+
+/* ---------- LINE share ---------- */
+const rocD=s=>{const d=roc(s);return d.y+'/'+d.md};
+function friendsText(){
+ const rs=inSeason().sort((a,b)=>b.date.localeCompare(a.date));
+ const stage=rs.find(r=>r.stage)?.stage||STAGES[stageByMonth()][0];
+ const g=rs.find(r=>r.kind==='growth'&&(r.note||r.title));
+ const lines=rs.filter(isSale).flatMap(r=>r.lines||[]);
+ let t=`🍑 紅玉桃園近況（${rocD(todayStr())}）\n\n🌱 目前階段：${stage}\n`;
+ if(g)t+=`📝 最近果況（${rocD(g.date)}）：${g.title||''}${g.note?'，'+g.note:''}\n`;
+ t+=`\n🎁 紅玉禮盒（淨重約 1.8～2.3 台斤）\n`;
+ const sold=GRADES.filter(G=>G.n).map(G=>{const ls=lines.filter(l=>l.grade===G.g);const q=ls.reduce((a,l)=>a+num(l.qty),0);const v=ls.reduce((a,l)=>a+num(l.qty)*num(l.price),0);return {G,q,v}});
+ sold.forEach(({G,q,v})=>{t+=`・${G.g}裝（${G.d}，${G.w}）`+(q?`：平均 ${money(v/q)} 元／盒，已賣 ${money(q)} 盒\n`:`\n`)});
+ if(!sold.some(x=>x.q))t+=`\n今年的禮盒還沒開賣，想預訂的親友可以先跟我說喔！\n`;
+ return t+`\n想訂購或有問題，歡迎直接回訊息 😊`;
+}
+function familyText(){
+ const rs=inSeason(),sales=rs.filter(isSale);
+ const out=rs.reduce((a,r)=>a+costOf(r),0),inc=sales.reduce((a,r)=>a+num(r.net),0),gross=sales.reduce((a,r)=>a+num(r.gross),0),comm=sales.reduce((a,r)=>a+num(r.comm),0),net=inc-out;
+ let t=`📊 紅玉桃園 ${curSeason} 年產季 收支對帳單\n（截至 ${rocD(todayStr())}）\n\n💰 總收入（實際拿到）：${money(inc)} 元\n`;
+ if(sales.length)t+=`　賣得總額 ${money(gross)} 元\n　扣佣金 ${money(comm)} 元\n　扣運費與其他 ${money(gross-comm-inc)} 元\n`;
+ t+=`\n💸 總支出：${money(out)} 元\n`;
+ CATS.map(c=>[c,rs.filter(r=>!isSale(r)&&(r.cat||'其他')===c).reduce((a,r)=>a+costOf(r),0)]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]).forEach(([c,v])=>t+=`　・${c}：${money(v)} 元\n`);
+ t+=`\n${net>=0?'✅ 實際淨賺：'+money(net)+' 元':'⏳ 目前還差 '+money(-net)+' 元回本'}\n`;
+ const sp=recs.filter(r=>r.kind==='spray'&&r.date<=todayStr()).sort((a,b)=>b.date.localeCompare(a.date))[0];
+ if(sp)t+=`\n🧪 最近一次噴藥：${rocD(sp.date)}${sp.tanks?`（${sp.tanks} 缸）`:''}\n　${itemsText(sp)||sp.title}\n`;
+ const ph=phiActive();if(ph.length)t+=`\n⚠️ 安全採收期：${ph.map(x=>`${x.name} 要到 ${rocD(x.safe)}`).join('、')}\n`;
+ return t;
+}
+async function shareText(kind){
+ const text=kind==='friends'?friendsText():familyText();
+ const title=kind==='friends'?'紅玉桃園近況':'紅玉桃園收支對帳單';
+ let copied=false;
+ try{await navigator.clipboard.writeText(text);copied=true}catch(e){}
+ if(navigator.share){try{await navigator.share({title,text});return}catch(e){if(e?.name==='AbortError')return}}
+ $('shTitle').textContent=copied?'已複製！請打開 LINE 貼上':'請按「打開 LINE 直接傳送」';
+ $('shHint').textContent=copied?'在 LINE 的聊天框長按，選「貼上」就好。也可以按下面的綠色按鈕直接傳。':'這台手機不能自動複製，請按綠色按鈕，或長按下面的文字全選複製。';
+ $('shText').value=text;$('shLine').href='https://line.me/R/share?text='+encodeURIComponent(text);
+ $('shareSheet').classList.remove('hide');
+}
+$('shCopy').onclick=async()=>{try{await navigator.clipboard.writeText($('shText').value);toast('已複製！請打開 LINE 貼上')}catch(e){$('shText').select();toast('請長按文字選「拷貝」')}};
+if(/\bLine\//i.test(navigator.userAgent))$('lineWarn').classList.remove('hide');
+
+/* ---------- storage with offline outbox ---------- */
+const OBKEY='peachOutbox',CKEY='peachCache';
+const lsGet=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}};
+let outbox=lsGet(OBKEY,[]),flushing=false;
+const newId=()=>'m'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const withTimeout=(p,ms)=>Promise.race([p,new Promise((_,no)=>setTimeout(()=>no({code:'timeout'}),ms))]);
+const isOffline=e=>!navigator.onLine||['unavailable','timeout','resource_exhausted'].includes(e?.code)||e instanceof TypeError||/network|fetch|offline|failed|load/i.test(e?.message||'');
+/* ---------- Google Apps Script API ---------- */
+let cfg={url:lsGet('peachGAS',GAS_URL)||GAS_URL,key:lsGet('peachKey',FAMILY_KEY)??FAMILY_KEY};
+const cloudReady=()=>/^https:\/\/script\.google(usercontent)?\.com\//.test(cfg.url||'');
+async function apiGet(params){
+ const q=new URLSearchParams({...params,key:cfg.key||'',t:Date.now()});
+ const r=await fetch(cfg.url+'?'+q,{method:'GET',redirect:'follow',cache:'no-store'});
+ return apiCheck(await r.json().catch(()=>({ok:false,code:'server',message:'雲端回傳的不是資料，請確認部署時「誰可以存取」選了「所有人」'})));
+}
+async function apiPost(body){
+ const r=await fetch(cfg.url,{method:'POST',redirect:'follow',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({...body,key:cfg.key||''})});
+ return apiCheck(await r.json().catch(()=>({ok:false,code:'server',message:'雲端回傳的不是資料，請確認部署設定'})));
+}
+function apiCheck(j){if(j&&j.ok)return j;throw {code:j?.code==='unauthorized'?'unauthorized':(j?.code||'server'),message:j?.message||'雲端錯誤'}}
+const toB64=b=>new Promise((ok,no)=>{const fr=new FileReader();fr.onload=()=>ok(fr.result);fr.onerror=()=>no(fr.error);fr.readAsDataURL(b)});
+async function uploadPhoto(b){const d=await toB64(b);const n='桃園_'+todayStr().replace(/-/g,'')+'_'+Date.now().toString(36);return apiPost({action:'uploadPhoto',data:d,name:n})}
+const driveId=u=>(String(u).match(/[?&]id=([\w-]+)/)||String(u).match(/\/d\/([\w-]+)/)||[])[1];
+document.addEventListener('error',e=>{const im=e.target;if(im?.tagName!=='IMG'||im.dataset.fb)return;const id=driveId(im.src);if(id){im.dataset.fb='1';im.src='https://lh3.googleusercontent.com/d/'+id+'=w1200'}},true);
+// pending photos in IndexedDB
+let idbP=null;
+function idb(){if(!idbP)idbP=new Promise((ok,no)=>{try{const r=indexedDB.open('peachPhotos',1);r.onupgradeneeded=()=>r.result.createObjectStore('p');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)}catch(e){no(e)}});return idbP}
+const idbDo=(mode,fn)=>idb().then(d=>new Promise((ok,no)=>{const t=d.transaction('p',mode);const q=fn(t.objectStore('p'));t.oncomplete=()=>ok(q?.result);t.onerror=()=>no(t.error)}));
+async function keepPending(b){const id='pending:'+newId();pendURL[id]=URL.createObjectURL(b);try{await idbDo('readwrite',st=>st.put(b,id))}catch(e){toast('這台手機不能暫存照片，重新整理前請先連上網路',5000)}return id}
+async function loadPending(){try{const keys=await idbDo('readonly',st=>st.getAllKeys());for(const k of keys||[]){if(!pendURL[k]){const b=await idbDo('readonly',st=>st.get(k));if(b)pendURL[k]=URL.createObjectURL(b)}}render()}catch(e){}}
+async function resolvePhotos(data){
+ if(!Array.isArray(data?.photos)||!data.photos.some(p=>String(p).startsWith('pending:')))return data;
+ if(!cloudReady())throw {code:'unavailable'};
+ const out=[];
+ for(const p of data.photos){
+  if(!String(p).startsWith('pending:')){out.push(p);continue}
+  let b=null;try{b=await idbDo('readonly',st=>st.get(p))}catch(e){}
+  if(!b&&pendURL[p])b=await fetch(pendURL[p]).then(r=>r.blob()).catch(()=>null);
+  if(!b)continue;
+  const r=await withTimeout(uploadPhoto(b),45000);out.push(r.url);
+  try{await idbDo('readwrite',st=>st.delete(p))}catch(e){}
+ }
+ return {...data,photos:out};
+}
+function overlay(){
+ for(const o of outbox){
+  const [col,id]=o.path.split('/');
+  if(col==='settings'){if(o.data)settings={...settings,...o.data};continue}
+  const arr=col==='records'?recs:col==='products'?prods:null;if(!arr)continue;
+  const i=arr.findIndex(x=>x.id===id);
+  if(o.data==null){if(i>=0)arr.splice(i,1)}else if(i>=0)arr[i]={...o.data,id};else arr.push({...o.data,id});
+ }
+}
+function showOutbox(){
+ const n=outbox.length;$('outbox').classList.toggle('hide',!n);
+ $('obText').textContent=`${!cloudReady()?'☁️ 還沒設定雲端：':navigator.onLine?'':'📶 沒有網路：'}${n} 筆還沒上傳（已先存在這支手機）`;
+}
+function cacheNow(){lsSet(CKEY,{recs,prods,settings,at:Date.now()})}
+async function sendOps(list){
+ if(!cloudReady())throw {code:'unavailable'};
+ for(const o of list)if(o.data)o.data=await resolvePhotos(o.data);
+ await withTimeout(apiPost({action:'bulk',ops:list.map(o=>({path:o.path,data:o.data}))}),30000);
+}
+const sendOp=o=>sendOps([o]);
+async function write(path,data,okMsg){
+ // apply locally right away
+ outbox=outbox.filter(o=>o.path!==path);
+ const op={path,data,ts:Date.now()};
+ const [col,id]=path.split('/');
+ if(col!=='settings'){const arr=col==='records'?recs:prods;const i=arr.findIndex(x=>x.id===id);if(data==null){if(i>=0)arr.splice(i,1)}else if(i>=0)arr[i]={...data,id};else arr.push({...data,id})}
+ render();
+ try{
+  if(!navigator.onLine)throw {code:'unavailable'};
+  await sendOp(op);toast(okMsg||'存好了 ✓');cacheNow();flush();setTimeout(refresh,1500);return true;
+ }catch(e){
+  if(isOffline(e)){outbox.push(op);lsSet(OBKEY,outbox);showOutbox();cacheNow();toast(cloudReady()?'沒有訊號，已先存在手機裡，有網路會自動上傳 ✓':'已先存在這支手機 ✓（還沒設定雲端網址）',4500);return true}
+  if(e?.code==='unauthorized'){outbox.push(op);lsSet(OBKEY,outbox);showOutbox();cacheNow();toast('通行碼不對，資料先存在手機裡。請到「備份」分頁檢查通行碼',6000);return true}
+  toast('儲存失敗：'+(e?.message||'請再按一次'),5000);return false;
+ }
+}
+async function flush(manual){
+ if(flushing||!outbox.length)return;
+ if(!cloudReady()){if(manual)toast('還沒設定雲端網址，資料先存在這支手機');return}
+ if(!navigator.onLine){if(manual)toast('還是沒有網路，等有訊號再按');return}
+ flushing=true;let done=0;
+ try{
+  while(outbox.length){
+   const batch=outbox.slice(0,20);
+   try{await sendOps(batch);outbox.splice(0,batch.length);done+=batch.length;lsSet(OBKEY,outbox);showOutbox()}
+   catch(e){
+    if(e?.code==='unauthorized'){toast('通行碼不對，請到「備份」分頁檢查',6000);break}
+    if(isOffline(e)){if(manual)toast('網路還不穩，晚點會再自動試');break}
+    toast('上傳失敗：'+(e?.message||''),6000);break;
+   }
+  }
+ }finally{flushing=false;lsSet(OBKEY,outbox);showOutbox();if(done){toast(`已上傳 ${done} 筆到 Google 試算表 ✓`);refresh()}}
+}
+$('obGo').onclick=()=>flush(true);
+addEventListener('online',()=>flush());
+addEventListener('offline',showOutbox);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)flush()});
+setInterval(()=>{if(outbox.length)flush()},30000);
+
+async function save(col,id,data){
+ return write(col+'/'+(id||newId()),data);
+}
+async function remove(col,id){
+ await write(col+'/'+id,null,'已刪除');
+}
+let refreshing=false,lastSync=0;
+async function refresh(){
+ if(refreshing)return;
+ if(!cloudReady()){$('status').textContent='還沒設定雲端：資料先存在這支手機。請到「備份」分頁貼上 Apps Script 網址';return}
+ if(!navigator.onLine){$('status').textContent='📶 沒有網路，先顯示上次的資料，新增的會先存在手機裡';return}
+ refreshing=true;
+ try{
+  const j=await withTimeout(apiGet({action:'all'}),20000);
+  recs=j.records||[];prods=j.products||[];settings={comm:6,tanks:4,...(j.settings||{})};
+  overlay();cacheNow();render();showSet();lastSync=Date.now();
+  const t=new Date();$('status').textContent=`已同步 ${t.getHours()}:${String(t.getMinutes()).padStart(2,'0')}：資料存在 Google 試算表，全家手機都看得到`;
+ }catch(e){
+  $('status').textContent=e?.code==='unauthorized'?'通行碼不對，請到「備份」分頁檢查':isOffline(e)?'雲端暫時連不上，先顯示上次的資料':'雲端錯誤：'+(e?.message||'');
+ }finally{refreshing=false}
+}
+// show last known data immediately
+{const c=lsGet(CKEY,null);if(c){recs=c.recs||[];prods=c.prods||[];settings={...settings,...(c.settings||{})};overlay()}}
+showOutbox();loadPending();
+
+render();showSet();
+function showCfg(){$('gUrl').value=cfg.url||'';$('gKey').value=cfg.key||''}
+showCfg();
+$('gSave').onclick=async()=>{
+ const url=$('gUrl').value.trim(),key=$('gKey').value.trim();
+ if(url&&!/^https:\/\/script\.google\.com\/.+\/exec/.test(url)){$('gMsg').textContent='網址看起來不對，要是 https://script.google.com/macros/s/…/exec';return}
+ cfg={url,key};lsSet('peachGAS',url);lsSet('peachKey',key);
+ if(!url){$('gMsg').textContent='已清除雲端網址，資料只會存在這支手機';showOutbox();refresh();return}
+ $('gMsg').textContent='測試連線中…';
+ try{await withTimeout(apiGet({action:'ping'}),20000);$('gMsg').textContent='✅ 連線成功！資料會存到 Google 試算表';toast('連線成功 ✓');await refresh();flush(true)}
+ catch(e){$('gMsg').textContent=e?.code==='unauthorized'?'❌ 通行碼不對，請和 Code.gs 的 FAMILY_KEY 對一下':'❌ 連不上：請確認網址、部署時「誰可以存取」選「所有人」，以及手機有網路'}
+};
+addEventListener('online',refresh);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-lastSync>20000)refresh()});
+setInterval(()=>{if(!document.hidden)refresh()},90000);
+refresh().then(()=>flush());
+if(!cloudReady())setTimeout(()=>{if(!recs.length&&!outbox.length)go('more')},300);
+const h=location.hash.slice(1);if(['home','list','sale','prod','grow','more'].includes(h))go(h);
+}
+</script>
+</body>
+</html>
